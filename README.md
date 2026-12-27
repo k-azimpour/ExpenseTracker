@@ -13,6 +13,7 @@ A simple Android app to track income and expenses, built with Jetpack Compose, R
 - Jetpack Compose
 - Room Database
 - ViewModel + StateFlow
-
+#Practice
+this branch was created to practice PR
 ## Author
 Kiana Azimpour
